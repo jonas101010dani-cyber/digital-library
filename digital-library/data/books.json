@@ -1,0 +1,6 @@
+[
+  {"title":"Pride and Prejudice","author":"Jane Austen","category":"Fiction","year":1813,"description":"A witty story of love and manners in rural England.","url":"https://www.gutenberg.org/ebooks/1342"},
+  {"title":"The Art of War","author":"Sun Tzu","category":"Philosophy","year":-500,"description":"Classic text on strategy and leadership.","url":"https://www.gutenberg.org/ebooks/132"},
+  {"title":"Frankenstein","author":"Mary Shelley","category":"Fiction","year":1818,"description":"A scientist creates life and faces the consequences.","url":"https://www.gutenberg.org/ebooks/84"},
+  {"title":"The Origin of Species","author":"Charles Darwin","category":"Science","year":1859,"description":"The foundation of evolutionary biology.","url":"https://www.gutenberg.org/ebooks/1228"}
+]

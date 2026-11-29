@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1f3a34">
+<title>My Digital Library</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <h1>My Digital Library</h1>
+  <input id="search" type="search" placeholder="Search title or author" aria-label="Search books">
+  <div id="filters" class="chips" role="group" aria-label="Categories"></div>
+</header>
+<main>
+  <p id="count" class="count"></p>
+  <ul id="list" class="grid"></ul>
+  <p id="empty" class="empty" hidden>No books match. Try another word or category.</p>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
